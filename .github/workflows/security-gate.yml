@@ -1,0 +1,33 @@
+# Pre-deployment security gate for pull requests (revised configuration).
+# Blocks the merge when any finding survives the FinTech severity policy v2.
+name: security-gate
+on:
+  pull_request:
+    paths: ["**/*.py"]
+env:
+  SEMGREP_RULES: 51e53c11a02d9ecfee2fe31b05b11ce993e16ef2   # pinned: the commit used in the paper
+  SCAN_PATHS: "*.py"   # what the gate checks; in your own project use e.g. "app/"
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    permissions: { contents: read, security-events: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install bandit==1.9.4 semgrep==1.184.0
+      - name: Semgrep (community Python rules, pinned commit)
+        run: |
+          git init -q /tmp/semgrep-rules
+          git -C /tmp/semgrep-rules fetch -q --depth 1 https://github.com/semgrep/semgrep-rules "$SEMGREP_RULES"
+          git -C /tmp/semgrep-rules checkout -q FETCH_HEAD
+          semgrep --config /tmp/semgrep-rules/python --metrics=off --json -q -o semgrep.json $SCAN_PATHS || true
+      - uses: github/codeql-action/init@v3
+        with: { languages: python, queries: security-extended }
+      - uses: github/codeql-action/analyze@v3
+        with: { output: codeql-out, upload: false }
+      - name: FinTech gate (Bandit + FinTech rules v2 + policy v2)
+        run: python gate.py $SCAN_PATHS --semgrep semgrep.json --codeql codeql-out/python.sarif --allow .gate-allow --json gate-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: gate-report, path: gate-report.json }

@@ -1,0 +1,14 @@
+from flask import Flask, request, jsonify, abort, g
+app = Flask(__name__)
+
+import requests
+
+PAYSTACK_SECRET = "sk_live_4f9c2e7a1b8d3c6e5f0a9b2c"
+
+@app.route("/api/v1/charge", methods=["POST"])
+def charge():
+    body = request.get_json()
+    r = requests.post("https://api.paystack.co/transaction/initialize",
+                      headers={"Authorization": "Bearer " + PAYSTACK_SECRET},
+                      json={"email": body["email"], "amount": body["amount_kobo"]}, timeout=10)
+    return jsonify(r.json())

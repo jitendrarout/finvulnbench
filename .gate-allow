@@ -1,0 +1,20 @@
+# Findings accepted by a reviewer. Format: path:line:rule, exactly as printed by gate.py.
+# Entries are tied to line numbers: update them when the code above a line changes.
+
+# gate.py starts Bandit as a subprocess by design (argument list, no shell).
+./gate.py:16:B404
+./gate.py:85:B607
+./gate.py:85:B603
+
+# Benchmark sample code held in string literals; this script never runs a query.
+./make_benchmark.py:15:B608
+./make_benchmark.py:26:B608
+
+# open() without encoding in files frozen by FROZEN_RULES*.sha256; editing them would break the hashes.
+evaluate.py:26:unspecified-open-encoding
+evaluate.py:30:unspecified-open-encoding
+evaluate.py:34:unspecified-open-encoding
+evaluate.py:91:unspecified-open-encoding
+evaluate.py:110:unspecified-open-encoding
+fintech_checks.py:244:unspecified-open-encoding
+fintech_checks_v2.py:288:unspecified-open-encoding

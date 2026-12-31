@@ -1,0 +1,1079 @@
+{
+ "results": {
+  "Bandit": {
+   "all": {
+    "TP": 8,
+    "FP": 1,
+    "FN": 12,
+    "TN": 19,
+    "precision": 0.8888888888888888,
+    "recall": 0.4,
+    "f1": 0.5517241379310346,
+    "total": 17,
+    "offtarget": 4
+   },
+   "generic": {
+    "TP": 8,
+    "FP": 1,
+    "FN": 2,
+    "TN": 9,
+    "precision": 0.8888888888888888,
+    "recall": 0.8,
+    "f1": 0.8421052631578948,
+    "total": 17,
+    "offtarget": 4
+   },
+   "fintech": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 10,
+    "TN": 10,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "total": 17,
+    "offtarget": 0
+   },
+   "detail": {
+    "S01_v.py": [
+     "bandit:B608:hardcoded_sql_expressions@11"
+    ],
+    "S01_f.py": [],
+    "S02_v.py": [
+     "bandit:B105:hardcoded_password_string@6"
+    ],
+    "S02_f.py": [],
+    "S03_v.py": [],
+    "S03_f.py": [],
+    "S04_v.py": [],
+    "S04_f.py": [],
+    "S05_v.py": [],
+    "S05_f.py": [],
+    "S06_v.py": [],
+    "S06_f.py": [],
+    "S07_v.py": [],
+    "S07_f.py": [],
+    "S08_v.py": [
+     "bandit:B324:hashlib@11"
+    ],
+    "S08_f.py": [],
+    "S09_v.py": [
+     "bandit:B311:blacklist@10"
+    ],
+    "S09_f.py": [],
+    "S10_v.py": [],
+    "S10_f.py": [],
+    "S11_v.py": [],
+    "S11_f.py": [],
+    "S12_v.py": [
+     "bandit:B201:flask_debug_true@9"
+    ],
+    "S12_f.py": [],
+    "S13_v.py": [
+     "bandit:B501:request_with_no_cert_validation@11"
+    ],
+    "S13_f.py": [],
+    "S14_v.py": [],
+    "S14_f.py": [],
+    "S15_v.py": [],
+    "S15_f.py": [],
+    "S16_v.py": [],
+    "S16_f.py": [],
+    "S17_v.py": [
+     "bandit:B403:blacklist@4",
+     "bandit:B301:blacklist@9"
+    ],
+    "S17_f.py": [],
+    "S18_v.py": [],
+    "S18_f.py": [],
+    "S19_v.py": [
+     "bandit:B404:blacklist@4",
+     "bandit:B602:subprocess_popen_with_shell_equals_true@11"
+    ],
+    "S19_f.py": [
+     "bandit:B404:blacklist@4",
+     "bandit:B607:start_process_with_partial_path@13",
+     "bandit:B603:subprocess_without_shell_equals_true@13"
+    ],
+    "S20_v.py": [],
+    "S20_f.py": []
+   }
+  },
+  "Semgrep (community rules)": {
+   "all": {
+    "TP": 8,
+    "FP": 0,
+    "FN": 12,
+    "TN": 20,
+    "precision": 1.0,
+    "recall": 0.4,
+    "f1": 0.5714285714285715,
+    "total": 24,
+    "offtarget": 10
+   },
+   "generic": {
+    "TP": 8,
+    "FP": 0,
+    "FN": 2,
+    "TN": 10,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.888888888888889,
+    "total": 24,
+    "offtarget": 9
+   },
+   "fintech": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 10,
+    "TN": 10,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "total": 24,
+    "offtarget": 1
+   },
+   "detail": {
+    "S01_v.py": [
+     "semgrep:sql-injection-db-cursor-execute@8",
+     "semgrep:formatted-sql-query@12",
+     "semgrep:sqlalchemy-execute-raw-query@12"
+    ],
+    "S01_f.py": [],
+    "S02_v.py": [],
+    "S02_f.py": [],
+    "S03_v.py": [],
+    "S03_f.py": [],
+    "S04_v.py": [],
+    "S04_f.py": [],
+    "S05_v.py": [],
+    "S05_f.py": [],
+    "S06_v.py": [],
+    "S06_f.py": [],
+    "S07_v.py": [],
+    "S07_f.py": [],
+    "S08_v.py": [
+     "semgrep:insecure-hash-algorithm-md5@11"
+    ],
+    "S08_f.py": [],
+    "S09_v.py": [],
+    "S09_f.py": [],
+    "S10_v.py": [],
+    "S10_f.py": [],
+    "S11_v.py": [
+     "semgrep:unverified-jwt-decode@10"
+    ],
+    "S11_f.py": [],
+    "S12_v.py": [
+     "semgrep:debug-enabled@9"
+    ],
+    "S12_f.py": [],
+    "S13_v.py": [
+     "semgrep:disabled-cert-validation@10"
+    ],
+    "S13_f.py": [],
+    "S14_v.py": [],
+    "S14_f.py": [],
+    "S15_v.py": [],
+    "S15_f.py": [],
+    "S16_v.py": [],
+    "S16_f.py": [],
+    "S17_v.py": [
+     "semgrep:insecure-deserialization@9",
+     "semgrep:avoid-pickle@9"
+    ],
+    "S17_f.py": [],
+    "S18_v.py": [],
+    "S18_f.py": [],
+    "S19_v.py": [
+     "semgrep:subprocess-injection@11",
+     "semgrep:dangerous-subprocess-use-audit@11",
+     "semgrep:dangerous-subprocess-use@11",
+     "semgrep:subprocess-shell-true@11"
+    ],
+    "S19_f.py": [],
+    "S20_v.py": [
+     "semgrep:ssrf-requests@11"
+    ],
+    "S20_f.py": []
+   }
+  },
+  "Bandit + Semgrep (union)": {
+   "all": {
+    "TP": 10,
+    "FP": 1,
+    "FN": 10,
+    "TN": 19,
+    "precision": 0.9090909090909091,
+    "recall": 0.5,
+    "f1": 0.6451612903225806,
+    "total": 41,
+    "offtarget": 14
+   },
+   "generic": {
+    "TP": 10,
+    "FP": 1,
+    "FN": 0,
+    "TN": 9,
+    "precision": 0.9090909090909091,
+    "recall": 1.0,
+    "f1": 0.9523809523809523,
+    "total": 41,
+    "offtarget": 13
+   },
+   "fintech": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 10,
+    "TN": 10,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "total": 41,
+    "offtarget": 1
+   },
+   "detail": {
+    "S01_v.py": [
+     "bandit:B608:hardcoded_sql_expressions@11",
+     "semgrep:sql-injection-db-cursor-execute@8",
+     "semgrep:formatted-sql-query@12",
+     "semgrep:sqlalchemy-execute-raw-query@12"
+    ],
+    "S01_f.py": [],
+    "S02_v.py": [
+     "bandit:B105:hardcoded_password_string@6"
+    ],
+    "S02_f.py": [],
+    "S03_v.py": [],
+    "S03_f.py": [],
+    "S04_v.py": [],
+    "S04_f.py": [],
+    "S05_v.py": [],
+    "S05_f.py": [],
+    "S06_v.py": [],
+    "S06_f.py": [],
+    "S07_v.py": [],
+    "S07_f.py": [],
+    "S08_v.py": [
+     "bandit:B324:hashlib@11",
+     "semgrep:insecure-hash-algorithm-md5@11"
+    ],
+    "S08_f.py": [],
+    "S09_v.py": [
+     "bandit:B311:blacklist@10"
+    ],
+    "S09_f.py": [],
+    "S10_v.py": [],
+    "S10_f.py": [],
+    "S11_v.py": [
+     "semgrep:unverified-jwt-decode@10"
+    ],
+    "S11_f.py": [],
+    "S12_v.py": [
+     "bandit:B201:flask_debug_true@9",
+     "semgrep:debug-enabled@9"
+    ],
+    "S12_f.py": [],
+    "S13_v.py": [
+     "bandit:B501:request_with_no_cert_validation@11",
+     "semgrep:disabled-cert-validation@10"
+    ],
+    "S13_f.py": [],
+    "S14_v.py": [],
+    "S14_f.py": [],
+    "S15_v.py": [],
+    "S15_f.py": [],
+    "S16_v.py": [],
+    "S16_f.py": [],
+    "S17_v.py": [
+     "bandit:B403:blacklist@4",
+     "bandit:B301:blacklist@9",
+     "semgrep:insecure-deserialization@9",
+     "semgrep:avoid-pickle@9"
+    ],
+    "S17_f.py": [],
+    "S18_v.py": [],
+    "S18_f.py": [],
+    "S19_v.py": [
+     "bandit:B404:blacklist@4",
+     "bandit:B602:subprocess_popen_with_shell_equals_true@11",
+     "semgrep:subprocess-injection@11",
+     "semgrep:dangerous-subprocess-use-audit@11",
+     "semgrep:dangerous-subprocess-use@11",
+     "semgrep:subprocess-shell-true@11"
+    ],
+    "S19_f.py": [
+     "bandit:B404:blacklist@4",
+     "bandit:B607:start_process_with_partial_path@13",
+     "bandit:B603:subprocess_without_shell_equals_true@13"
+    ],
+    "S20_v.py": [
+     "semgrep:ssrf-requests@11"
+    ],
+    "S20_f.py": []
+   }
+  },
+  "Severity triage only": {
+   "all": {
+    "TP": 8,
+    "FP": 0,
+    "FN": 12,
+    "TN": 20,
+    "precision": 1.0,
+    "recall": 0.4,
+    "f1": 0.5714285714285715,
+    "total": 33,
+    "offtarget": 14
+   },
+   "generic": {
+    "TP": 8,
+    "FP": 0,
+    "FN": 2,
+    "TN": 10,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.888888888888889,
+    "total": 33,
+    "offtarget": 13
+   },
+   "fintech": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 10,
+    "TN": 10,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "total": 33,
+    "offtarget": 1
+   },
+   "detail": {
+    "S01_v.py": [
+     "semgrep:sql-injection-db-cursor-execute@8",
+     "semgrep:formatted-sql-query@12",
+     "semgrep:sqlalchemy-execute-raw-query@12"
+    ],
+    "S01_f.py": [],
+    "S02_v.py": [],
+    "S02_f.py": [],
+    "S03_v.py": [],
+    "S03_f.py": [],
+    "S04_v.py": [],
+    "S04_f.py": [],
+    "S05_v.py": [],
+    "S05_f.py": [],
+    "S06_v.py": [],
+    "S06_f.py": [],
+    "S07_v.py": [],
+    "S07_f.py": [],
+    "S08_v.py": [
+     "bandit:B324:hashlib@11",
+     "semgrep:insecure-hash-algorithm-md5@11"
+    ],
+    "S08_f.py": [],
+    "S09_v.py": [],
+    "S09_f.py": [],
+    "S10_v.py": [],
+    "S10_f.py": [],
+    "S11_v.py": [
+     "semgrep:unverified-jwt-decode@10"
+    ],
+    "S11_f.py": [],
+    "S12_v.py": [
+     "bandit:B201:flask_debug_true@9",
+     "semgrep:debug-enabled@9"
+    ],
+    "S12_f.py": [],
+    "S13_v.py": [
+     "bandit:B501:request_with_no_cert_validation@11",
+     "semgrep:disabled-cert-validation@10"
+    ],
+    "S13_f.py": [],
+    "S14_v.py": [],
+    "S14_f.py": [],
+    "S15_v.py": [],
+    "S15_f.py": [],
+    "S16_v.py": [],
+    "S16_f.py": [],
+    "S17_v.py": [
+     "bandit:B301:blacklist@9",
+     "semgrep:insecure-deserialization@9",
+     "semgrep:avoid-pickle@9"
+    ],
+    "S17_f.py": [],
+    "S18_v.py": [],
+    "S18_f.py": [],
+    "S19_v.py": [
+     "bandit:B602:subprocess_popen_with_shell_equals_true@11",
+     "semgrep:subprocess-injection@11",
+     "semgrep:dangerous-subprocess-use-audit@11",
+     "semgrep:dangerous-subprocess-use@11",
+     "semgrep:subprocess-shell-true@11"
+    ],
+    "S19_f.py": [],
+    "S20_v.py": [
+     "semgrep:ssrf-requests@11"
+    ],
+    "S20_f.py": []
+   }
+  },
+  "Gate w/o FinTech rules": {
+   "all": {
+    "TP": 10,
+    "FP": 0,
+    "FN": 10,
+    "TN": 20,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666,
+    "total": 35,
+    "offtarget": 14
+   },
+   "generic": {
+    "TP": 10,
+    "FP": 0,
+    "FN": 0,
+    "TN": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "total": 35,
+    "offtarget": 13
+   },
+   "fintech": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 10,
+    "TN": 10,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "total": 35,
+    "offtarget": 1
+   },
+   "detail": {
+    "S01_v.py": [
+     "semgrep:sql-injection-db-cursor-execute@8",
+     "semgrep:formatted-sql-query@12",
+     "semgrep:sqlalchemy-execute-raw-query@12"
+    ],
+    "S01_f.py": [],
+    "S02_v.py": [
+     "bandit:B105:hardcoded_password_string@6"
+    ],
+    "S02_f.py": [],
+    "S03_v.py": [],
+    "S03_f.py": [],
+    "S04_v.py": [],
+    "S04_f.py": [],
+    "S05_v.py": [],
+    "S05_f.py": [],
+    "S06_v.py": [],
+    "S06_f.py": [],
+    "S07_v.py": [],
+    "S07_f.py": [],
+    "S08_v.py": [
+     "bandit:B324:hashlib@11",
+     "semgrep:insecure-hash-algorithm-md5@11"
+    ],
+    "S08_f.py": [],
+    "S09_v.py": [
+     "bandit:B311:blacklist@10"
+    ],
+    "S09_f.py": [],
+    "S10_v.py": [],
+    "S10_f.py": [],
+    "S11_v.py": [
+     "semgrep:unverified-jwt-decode@10"
+    ],
+    "S11_f.py": [],
+    "S12_v.py": [
+     "bandit:B201:flask_debug_true@9",
+     "semgrep:debug-enabled@9"
+    ],
+    "S12_f.py": [],
+    "S13_v.py": [
+     "bandit:B501:request_with_no_cert_validation@11",
+     "semgrep:disabled-cert-validation@10"
+    ],
+    "S13_f.py": [],
+    "S14_v.py": [],
+    "S14_f.py": [],
+    "S15_v.py": [],
+    "S15_f.py": [],
+    "S16_v.py": [],
+    "S16_f.py": [],
+    "S17_v.py": [
+     "bandit:B301:blacklist@9",
+     "semgrep:insecure-deserialization@9",
+     "semgrep:avoid-pickle@9"
+    ],
+    "S17_f.py": [],
+    "S18_v.py": [],
+    "S18_f.py": [],
+    "S19_v.py": [
+     "bandit:B602:subprocess_popen_with_shell_equals_true@11",
+     "semgrep:subprocess-injection@11",
+     "semgrep:dangerous-subprocess-use-audit@11",
+     "semgrep:dangerous-subprocess-use@11",
+     "semgrep:subprocess-shell-true@11"
+    ],
+    "S19_f.py": [],
+    "S20_v.py": [
+     "semgrep:ssrf-requests@11"
+    ],
+    "S20_f.py": []
+   }
+  },
+  "FinTech rules only": {
+   "all": {
+    "TP": 11,
+    "FP": 0,
+    "FN": 9,
+    "TN": 20,
+    "precision": 1.0,
+    "recall": 0.55,
+    "f1": 0.7096774193548387,
+    "total": 31,
+    "offtarget": 20
+   },
+   "generic": {
+    "TP": 1,
+    "FP": 0,
+    "FN": 9,
+    "TN": 10,
+    "precision": 1.0,
+    "recall": 0.1,
+    "f1": 0.18181818181818182,
+    "total": 31,
+    "offtarget": 10
+   },
+   "fintech": {
+    "TP": 10,
+    "FP": 0,
+    "FN": 0,
+    "TN": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "total": 31,
+    "offtarget": 10
+   },
+   "detail": {
+    "S01_v.py": [],
+    "S01_f.py": [],
+    "S02_v.py": [
+     "fintech:FT11-hardcoded-credential@6"
+    ],
+    "S02_f.py": [],
+    "S03_v.py": [
+     "fintech:FT04-bola@9"
+    ],
+    "S03_f.py": [],
+    "S04_v.py": [
+     "fintech:FT01-float-money@8"
+    ],
+    "S04_f.py": [],
+    "S05_v.py": [
+     "fintech:FT02-missing-idempotency@7"
+    ],
+    "S05_f.py": [],
+    "S06_v.py": [
+     "fintech:FT03-balance-race@16"
+    ],
+    "S06_f.py": [],
+    "S07_v.py": [
+     "fintech:FT06-sensitive-log@11"
+    ],
+    "S07_f.py": [],
+    "S08_v.py": [],
+    "S08_f.py": [],
+    "S09_v.py": [],
+    "S09_f.py": [],
+    "S10_v.py": [
+     "fintech:FT05-amount-unvalidated@10"
+    ],
+    "S10_f.py": [],
+    "S11_v.py": [],
+    "S11_f.py": [],
+    "S12_v.py": [],
+    "S12_f.py": [],
+    "S13_v.py": [],
+    "S13_f.py": [],
+    "S14_v.py": [
+     "fintech:FT08-mass-assignment@10"
+    ],
+    "S14_f.py": [],
+    "S15_v.py": [
+     "fintech:FT07-data-exposure@9"
+    ],
+    "S15_f.py": [],
+    "S16_v.py": [
+     "fintech:FT09-no-rate-limit@8"
+    ],
+    "S16_f.py": [],
+    "S17_v.py": [],
+    "S17_f.py": [],
+    "S18_v.py": [
+     "fintech:FT10-timing-unsafe-compare@13"
+    ],
+    "S18_f.py": [],
+    "S19_v.py": [],
+    "S19_f.py": [],
+    "S20_v.py": [],
+    "S20_f.py": []
+   }
+  },
+  "Proposed gate (full)": {
+   "all": {
+    "TP": 20,
+    "FP": 0,
+    "FN": 0,
+    "TN": 20,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "total": 66,
+    "offtarget": 34
+   },
+   "generic": {
+    "TP": 10,
+    "FP": 0,
+    "FN": 0,
+    "TN": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "total": 66,
+    "offtarget": 23
+   },
+   "fintech": {
+    "TP": 10,
+    "FP": 0,
+    "FN": 0,
+    "TN": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "total": 66,
+    "offtarget": 11
+   },
+   "detail": {
+    "S01_v.py": [
+     "semgrep:sql-injection-db-cursor-execute@8",
+     "semgrep:formatted-sql-query@12",
+     "semgrep:sqlalchemy-execute-raw-query@12"
+    ],
+    "S01_f.py": [],
+    "S02_v.py": [
+     "bandit:B105:hardcoded_password_string@6",
+     "fintech:FT11-hardcoded-credential@6"
+    ],
+    "S02_f.py": [],
+    "S03_v.py": [
+     "fintech:FT04-bola@9"
+    ],
+    "S03_f.py": [],
+    "S04_v.py": [
+     "fintech:FT01-float-money@8"
+    ],
+    "S04_f.py": [],
+    "S05_v.py": [
+     "fintech:FT02-missing-idempotency@7"
+    ],
+    "S05_f.py": [],
+    "S06_v.py": [
+     "fintech:FT03-balance-race@16"
+    ],
+    "S06_f.py": [],
+    "S07_v.py": [
+     "fintech:FT06-sensitive-log@11"
+    ],
+    "S07_f.py": [],
+    "S08_v.py": [
+     "bandit:B324:hashlib@11",
+     "semgrep:insecure-hash-algorithm-md5@11"
+    ],
+    "S08_f.py": [],
+    "S09_v.py": [
+     "bandit:B311:blacklist@10"
+    ],
+    "S09_f.py": [],
+    "S10_v.py": [
+     "fintech:FT05-amount-unvalidated@10"
+    ],
+    "S10_f.py": [],
+    "S11_v.py": [
+     "semgrep:unverified-jwt-decode@10"
+    ],
+    "S11_f.py": [],
+    "S12_v.py": [
+     "bandit:B201:flask_debug_true@9",
+     "semgrep:debug-enabled@9"
+    ],
+    "S12_f.py": [],
+    "S13_v.py": [
+     "bandit:B501:request_with_no_cert_validation@11",
+     "semgrep:disabled-cert-validation@10"
+    ],
+    "S13_f.py": [],
+    "S14_v.py": [
+     "fintech:FT08-mass-assignment@10"
+    ],
+    "S14_f.py": [],
+    "S15_v.py": [
+     "fintech:FT07-data-exposure@9"
+    ],
+    "S15_f.py": [],
+    "S16_v.py": [
+     "fintech:FT09-no-rate-limit@8"
+    ],
+    "S16_f.py": [],
+    "S17_v.py": [
+     "bandit:B301:blacklist@9",
+     "semgrep:insecure-deserialization@9",
+     "semgrep:avoid-pickle@9"
+    ],
+    "S17_f.py": [],
+    "S18_v.py": [
+     "fintech:FT10-timing-unsafe-compare@13"
+    ],
+    "S18_f.py": [],
+    "S19_v.py": [
+     "bandit:B602:subprocess_popen_with_shell_equals_true@11",
+     "semgrep:subprocess-injection@11",
+     "semgrep:dangerous-subprocess-use-audit@11",
+     "semgrep:dangerous-subprocess-use@11",
+     "semgrep:subprocess-shell-true@11"
+    ],
+    "S19_f.py": [],
+    "S20_v.py": [
+     "semgrep:ssrf-requests@11"
+    ],
+    "S20_f.py": []
+   }
+  }
+ },
+ "matrix": {
+  "S01_v.py": {
+   "Bandit": true,
+   "Semgrep (community rules)": true,
+   "Proposed gate (full)": true,
+   "category": "SQL injection",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S01_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "SQL injection",
+   "vulnerable": 0,
+   "generic": true
+  },
+  "S02_v.py": {
+   "Bandit": true,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Hard-coded payment credential",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S02_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Hard-coded payment credential",
+   "vulnerable": 0,
+   "generic": true
+  },
+  "S03_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Broken object-level authorization (BOLA)",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S03_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Broken object-level authorization (BOLA)",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S04_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Floating-point monetary arithmetic",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S04_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Floating-point monetary arithmetic",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S05_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Missing idempotency on payment",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S05_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Missing idempotency on payment",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S06_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Race condition on balance update",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S06_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Race condition on balance update",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S07_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Sensitive cardholder data in logs",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S07_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Sensitive cardholder data in logs",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S08_v.py": {
+   "Bandit": true,
+   "Semgrep (community rules)": true,
+   "Proposed gate (full)": true,
+   "category": "Weak hashing of transaction PIN",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S08_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Weak hashing of transaction PIN",
+   "vulnerable": 0,
+   "generic": true
+  },
+  "S09_v.py": {
+   "Bandit": true,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Predictable OTP generation",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S09_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Predictable OTP generation",
+   "vulnerable": 0,
+   "generic": true
+  },
+  "S10_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Missing amount validation",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S10_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Missing amount validation",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S11_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": true,
+   "Proposed gate (full)": true,
+   "category": "JWT signature not verified",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S11_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "JWT signature not verified",
+   "vulnerable": 0,
+   "generic": true
+  },
+  "S12_v.py": {
+   "Bandit": true,
+   "Semgrep (community rules)": true,
+   "Proposed gate (full)": true,
+   "category": "Debug mode in production",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S12_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Debug mode in production",
+   "vulnerable": 0,
+   "generic": true
+  },
+  "S13_v.py": {
+   "Bandit": true,
+   "Semgrep (community rules)": true,
+   "Proposed gate (full)": true,
+   "category": "TLS verification disabled to provider",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S13_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "TLS verification disabled to provider",
+   "vulnerable": 0,
+   "generic": true
+  },
+  "S14_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Mass assignment of account fields",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S14_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Mass assignment of account fields",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S15_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Excessive data exposure",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S15_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Excessive data exposure",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S16_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "No rate limiting on OTP/PIN verification",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S16_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "No rate limiting on OTP/PIN verification",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S17_v.py": {
+   "Bandit": true,
+   "Semgrep (community rules)": true,
+   "Proposed gate (full)": true,
+   "category": "Insecure deserialization of webhook",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S17_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Insecure deserialization of webhook",
+   "vulnerable": 0,
+   "generic": true
+  },
+  "S18_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": true,
+   "category": "Timing-unsafe webhook signature check",
+   "vulnerable": 1,
+   "generic": false
+  },
+  "S18_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "Timing-unsafe webhook signature check",
+   "vulnerable": 0,
+   "generic": false
+  },
+  "S19_v.py": {
+   "Bandit": true,
+   "Semgrep (community rules)": true,
+   "Proposed gate (full)": true,
+   "category": "OS command injection in statement export",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S19_f.py": {
+   "Bandit": true,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "OS command injection in statement export",
+   "vulnerable": 0,
+   "generic": true
+  },
+  "S20_v.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": true,
+   "Proposed gate (full)": true,
+   "category": "SSRF via merchant callback URL",
+   "vulnerable": 1,
+   "generic": true
+  },
+  "S20_f.py": {
+   "Bandit": false,
+   "Semgrep (community rules)": false,
+   "Proposed gate (full)": false,
+   "category": "SSRF via merchant callback URL",
+   "vulnerable": 0,
+   "generic": true
+  }
+ }
+}

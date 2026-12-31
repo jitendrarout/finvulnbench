@@ -1,0 +1,98 @@
+[
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "../ext/VAmPI/api_views/books.py",
+  "line": 53,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: secret",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "../ext/VAmPI/api_views/books.py",
+  "line": 65,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: secret",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "../ext/VAmPI/api_views/json_schemas.py",
+  "line": 3,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: password",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "../ext/VAmPI/api_views/json_schemas.py",
+  "line": 13,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: password",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "../ext/VAmPI/api_views/json_schemas.py",
+  "line": 30,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: secret",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "../ext/VAmPI/api_views/users.py",
+  "line": 197,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: Password",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT11-hardcoded-credential",
+  "cwe": [
+   798
+  ],
+  "file": "../ext/VAmPI/config.py",
+  "line": 13,
+  "severity": "HIGH",
+  "message": "Hard-coded credential assigned to 'SECRET_KEY'",
+  "remediation": "Load secrets from a vault or environment; rotate the exposed key."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "../ext/VAmPI/models/user_model.py",
+  "line": 59,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: password",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ }
+]

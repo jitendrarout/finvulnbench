@@ -1,0 +1,1496 @@
+{
+ "bench": {
+  "Bandit": {
+   "TP": 8,
+   "FP": 1,
+   "FN": 12,
+   "TN": 19,
+   "sFP": 1,
+   "sTN": 19,
+   "precision": 0.8888888888888888,
+   "recall": 0.4,
+   "f1": 0.5517241379310346,
+   "mcc": 0.41907903806247476,
+   "strict_precision": 0.8888888888888888,
+   "strict_f1": 0.5517241379310346,
+   "strict_mcc": 0.41907903806247476,
+   "recall_generic": 0.8,
+   "recall_fintech": 0.0,
+   "findings": 17,
+   "offtarget": 4
+  },
+  "Semgrep": {
+   "TP": 8,
+   "FP": 0,
+   "FN": 12,
+   "TN": 20,
+   "sFP": 3,
+   "sTN": 17,
+   "precision": 1.0,
+   "recall": 0.4,
+   "f1": 0.5714285714285715,
+   "mcc": 0.5,
+   "strict_precision": 0.7272727272727273,
+   "strict_f1": 0.5161290322580645,
+   "strict_mcc": 0.2799462554779271,
+   "recall_generic": 0.8,
+   "recall_fintech": 0.0,
+   "findings": 24,
+   "offtarget": 10
+  },
+  "CodeQL": {
+   "TP": 7,
+   "FP": 1,
+   "FN": 13,
+   "TN": 19,
+   "sFP": 2,
+   "sTN": 18,
+   "precision": 0.875,
+   "recall": 0.35,
+   "f1": 0.4999999999999999,
+   "mcc": 0.375,
+   "strict_precision": 0.7777777777777778,
+   "strict_f1": 0.48275862068965514,
+   "strict_mcc": 0.2993421700446248,
+   "recall_generic": 0.6,
+   "recall_fintech": 0.1,
+   "findings": 10,
+   "offtarget": 2
+  },
+  "Bandit \u222a Semgrep": {
+   "TP": 10,
+   "FP": 1,
+   "FN": 10,
+   "TN": 19,
+   "sFP": 4,
+   "sTN": 16,
+   "precision": 0.9090909090909091,
+   "recall": 0.5,
+   "f1": 0.6451612903225806,
+   "mcc": 0.5039032598602688,
+   "strict_precision": 0.7142857142857143,
+   "strict_f1": 0.588235294117647,
+   "strict_mcc": 0.3144854510165755,
+   "recall_generic": 1.0,
+   "recall_fintech": 0.0,
+   "findings": 41,
+   "offtarget": 14
+  },
+  "Bandit \u222a Semgrep \u222a CodeQL": {
+   "TP": 11,
+   "FP": 2,
+   "FN": 9,
+   "TN": 18,
+   "sFP": 5,
+   "sTN": 15,
+   "precision": 0.8461538461538461,
+   "recall": 0.55,
+   "f1": 0.6666666666666667,
+   "mcc": 0.4803844614152614,
+   "strict_precision": 0.6875,
+   "strict_f1": 0.6111111111111112,
+   "strict_mcc": 0.3061862178478973,
+   "recall_generic": 1.0,
+   "recall_fintech": 0.1,
+   "findings": 51,
+   "offtarget": 16
+  },
+  "FT rules v1": {
+   "TP": 11,
+   "FP": 0,
+   "FN": 9,
+   "TN": 20,
+   "sFP": 9,
+   "sTN": 11,
+   "precision": 1.0,
+   "recall": 0.55,
+   "f1": 0.7096774193548387,
+   "mcc": 0.6158817620514396,
+   "strict_precision": 0.55,
+   "strict_f1": 0.55,
+   "strict_mcc": 0.1,
+   "recall_generic": 0.1,
+   "recall_fintech": 1.0,
+   "findings": 31,
+   "offtarget": 20
+  },
+  "FT rules v2": {
+   "TP": 11,
+   "FP": 0,
+   "FN": 9,
+   "TN": 20,
+   "sFP": 9,
+   "sTN": 11,
+   "precision": 1.0,
+   "recall": 0.55,
+   "f1": 0.7096774193548387,
+   "mcc": 0.6158817620514396,
+   "strict_precision": 0.55,
+   "strict_f1": 0.55,
+   "strict_mcc": 0.1,
+   "recall_generic": 0.1,
+   "recall_fintech": 1.0,
+   "findings": 31,
+   "offtarget": 20
+  },
+  "Gate v1 (accepted paper)": {
+   "TP": 20,
+   "FP": 0,
+   "FN": 0,
+   "TN": 20,
+   "sFP": 11,
+   "sTN": 9,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "mcc": 1.0,
+   "strict_precision": 0.6451612903225806,
+   "strict_f1": 0.7843137254901961,
+   "strict_mcc": 0.5388159060803247,
+   "recall_generic": 1.0,
+   "recall_fintech": 1.0,
+   "findings": 66,
+   "offtarget": 34
+  },
+  "Gate v2 without CodeQL": {
+   "TP": 20,
+   "FP": 1,
+   "FN": 0,
+   "TN": 19,
+   "sFP": 11,
+   "sTN": 9,
+   "precision": 0.9523809523809523,
+   "recall": 1.0,
+   "f1": 0.975609756097561,
+   "mcc": 0.9511897312113419,
+   "strict_precision": 0.6451612903225806,
+   "strict_f1": 0.7843137254901961,
+   "strict_mcc": 0.5388159060803247,
+   "recall_generic": 1.0,
+   "recall_fintech": 1.0,
+   "findings": 72,
+   "offtarget": 34
+  },
+  "Gate v2 (revised)": {
+   "TP": 20,
+   "FP": 2,
+   "FN": 0,
+   "TN": 18,
+   "sFP": 11,
+   "sTN": 9,
+   "precision": 0.9090909090909091,
+   "recall": 1.0,
+   "f1": 0.9523809523809523,
+   "mcc": 0.9045340337332909,
+   "strict_precision": 0.6451612903225806,
+   "strict_f1": 0.7843137254901961,
+   "strict_mcc": 0.5388159060803247,
+   "recall_generic": 1.0,
+   "recall_fintech": 1.0,
+   "findings": 82,
+   "offtarget": 36
+  }
+ },
+ "vampi": {
+  "Bandit": {
+   "detected": [
+    "V1",
+    "V8"
+   ],
+   "n_detected": 2,
+   "n_gt": 8,
+   "recall": 0.25,
+   "findings": 7,
+   "true_findings": 3,
+   "fp": 4,
+   "precision": 0.42857142857142855
+  },
+  "Semgrep": {
+   "detected": [
+    "V8"
+   ],
+   "n_detected": 1,
+   "n_gt": 8,
+   "recall": 0.125,
+   "findings": 1,
+   "true_findings": 1,
+   "fp": 0,
+   "precision": 1.0
+  },
+  "CodeQL": {
+   "detected": [
+    "V6"
+   ],
+   "n_detected": 1,
+   "n_gt": 8,
+   "recall": 0.125,
+   "findings": 3,
+   "true_findings": 3,
+   "fp": 0,
+   "precision": 1.0
+  },
+  "Bandit \u222a Semgrep": {
+   "detected": [
+    "V1",
+    "V8"
+   ],
+   "n_detected": 2,
+   "n_gt": 8,
+   "recall": 0.25,
+   "findings": 8,
+   "true_findings": 4,
+   "fp": 4,
+   "precision": 0.5
+  },
+  "Bandit \u222a Semgrep \u222a CodeQL": {
+   "detected": [
+    "V1",
+    "V6",
+    "V8"
+   ],
+   "n_detected": 3,
+   "n_gt": 8,
+   "recall": 0.375,
+   "findings": 11,
+   "true_findings": 7,
+   "fp": 4,
+   "precision": 0.6363636363636364
+  },
+  "FT rules v1": {
+   "detected": [
+    "V4",
+    "V8"
+   ],
+   "n_detected": 2,
+   "n_gt": 8,
+   "recall": 0.25,
+   "findings": 8,
+   "true_findings": 2,
+   "fp": 6,
+   "precision": 0.25
+  },
+  "FT rules v2": {
+   "detected": [
+    "V4",
+    "V8"
+   ],
+   "n_detected": 2,
+   "n_gt": 8,
+   "recall": 0.25,
+   "findings": 4,
+   "true_findings": 2,
+   "fp": 2,
+   "precision": 0.5
+  },
+  "Gate v1 (accepted paper)": {
+   "detected": [
+    "V4",
+    "V8"
+   ],
+   "n_detected": 2,
+   "n_gt": 8,
+   "recall": 0.25,
+   "findings": 15,
+   "true_findings": 5,
+   "fp": 10,
+   "precision": 0.3333333333333333
+  },
+  "Gate v2 without CodeQL": {
+   "detected": [
+    "V1",
+    "V4",
+    "V8"
+   ],
+   "n_detected": 3,
+   "n_gt": 8,
+   "recall": 0.375,
+   "findings": 12,
+   "true_findings": 6,
+   "fp": 6,
+   "precision": 0.5
+  },
+  "Gate v2 (revised)": {
+   "detected": [
+    "V1",
+    "V4",
+    "V6",
+    "V8"
+   ],
+   "n_detected": 4,
+   "n_gt": 8,
+   "recall": 0.5,
+   "findings": 15,
+   "true_findings": 9,
+   "fp": 6,
+   "precision": 0.6
+  }
+ },
+ "crapi": {
+  "Bandit": {
+   "detected": [
+    "W6"
+   ],
+   "n_detected": 1,
+   "n_gt": 7,
+   "recall": 0.14285714285714285,
+   "findings": 24,
+   "true_findings": 13,
+   "fp": 11,
+   "precision": 0.5416666666666666
+  },
+  "Semgrep": {
+   "detected": [
+    "W2",
+    "W6"
+   ],
+   "n_detected": 2,
+   "n_gt": 7,
+   "recall": 0.2857142857142857,
+   "findings": 23,
+   "true_findings": 11,
+   "fp": 12,
+   "precision": 0.4782608695652174
+  },
+  "CodeQL": {
+   "detected": [
+    "W5",
+    "W6"
+   ],
+   "n_detected": 2,
+   "n_gt": 7,
+   "recall": 0.2857142857142857,
+   "findings": 14,
+   "true_findings": 13,
+   "fp": 1,
+   "precision": 0.9285714285714286
+  },
+  "Bandit \u222a Semgrep": {
+   "detected": [
+    "W2",
+    "W6"
+   ],
+   "n_detected": 2,
+   "n_gt": 7,
+   "recall": 0.2857142857142857,
+   "findings": 47,
+   "true_findings": 24,
+   "fp": 23,
+   "precision": 0.5106382978723404
+  },
+  "Bandit \u222a Semgrep \u222a CodeQL": {
+   "detected": [
+    "W2",
+    "W5",
+    "W6"
+   ],
+   "n_detected": 3,
+   "n_gt": 7,
+   "recall": 0.42857142857142855,
+   "findings": 61,
+   "true_findings": 37,
+   "fp": 24,
+   "precision": 0.6065573770491803
+  },
+  "FT rules v1": {
+   "detected": [],
+   "n_detected": 0,
+   "n_gt": 7,
+   "recall": 0.0,
+   "findings": 17,
+   "true_findings": 6,
+   "fp": 11,
+   "precision": 0.35294117647058826
+  },
+  "FT rules v2": {
+   "detected": [],
+   "n_detected": 0,
+   "n_gt": 7,
+   "recall": 0.0,
+   "findings": 7,
+   "true_findings": 6,
+   "fp": 1,
+   "precision": 0.8571428571428571
+  },
+  "Gate v1 (accepted paper)": {
+   "detected": [
+    "W2",
+    "W6"
+   ],
+   "n_detected": 2,
+   "n_gt": 7,
+   "recall": 0.2857142857142857,
+   "findings": 61,
+   "true_findings": 27,
+   "fp": 34,
+   "precision": 0.4426229508196721
+  },
+  "Gate v2 without CodeQL": {
+   "detected": [
+    "W2",
+    "W6"
+   ],
+   "n_detected": 2,
+   "n_gt": 7,
+   "recall": 0.2857142857142857,
+   "findings": 51,
+   "true_findings": 27,
+   "fp": 24,
+   "precision": 0.5294117647058824
+  },
+  "Gate v2 (revised)": {
+   "detected": [
+    "W2",
+    "W5",
+    "W6"
+   ],
+   "n_detected": 3,
+   "n_gt": 7,
+   "recall": 0.42857142857142855,
+   "findings": 65,
+   "true_findings": 40,
+   "fp": 25,
+   "precision": 0.6153846153846154
+  }
+ },
+ "outcomes": {
+  "Bandit": {
+   "S01": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S03": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S05": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S07": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S08": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S09": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S10": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S11": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S14": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S19": {
+    "v": true,
+    "f": true,
+    "f_target": true
+   },
+   "S20": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   }
+  },
+  "Semgrep": {
+   "S01": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": false,
+    "f": true,
+    "f_target": false
+   },
+   "S03": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S05": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S07": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S08": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S09": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S10": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S11": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S14": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S19": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S20": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   }
+  },
+  "CodeQL": {
+   "S01": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S03": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S05": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S07": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S08": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S09": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S10": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S11": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S14": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S19": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S20": {
+    "v": true,
+    "f": true,
+    "f_target": true
+   }
+  },
+  "Bandit \u222a Semgrep": {
+   "S01": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S03": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S05": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S07": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S08": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S09": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S10": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S11": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S14": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S19": {
+    "v": true,
+    "f": true,
+    "f_target": true
+   },
+   "S20": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   }
+  },
+  "Bandit \u222a Semgrep \u222a CodeQL": {
+   "S01": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S03": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S05": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S07": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S08": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S09": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S10": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S11": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S14": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S19": {
+    "v": true,
+    "f": true,
+    "f_target": true
+   },
+   "S20": {
+    "v": true,
+    "f": true,
+    "f_target": true
+   }
+  },
+  "FT rules v1": {
+   "S01": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S03": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S05": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S07": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S08": {
+    "v": false,
+    "f": true,
+    "f_target": false
+   },
+   "S09": {
+    "v": false,
+    "f": true,
+    "f_target": false
+   },
+   "S10": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S11": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": false,
+    "f": true,
+    "f_target": false
+   },
+   "S14": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S19": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S20": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   }
+  },
+  "FT rules v2": {
+   "S01": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S03": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S05": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S07": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S08": {
+    "v": false,
+    "f": true,
+    "f_target": false
+   },
+   "S09": {
+    "v": false,
+    "f": true,
+    "f_target": false
+   },
+   "S10": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S11": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": false,
+    "f": true,
+    "f_target": false
+   },
+   "S14": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S19": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   },
+   "S20": {
+    "v": false,
+    "f": false,
+    "f_target": false
+   }
+  },
+  "Gate v1 (accepted paper)": {
+   "S01": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S03": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S05": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S07": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S08": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S09": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S10": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S11": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S14": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S19": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S20": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   }
+  },
+  "Gate v2 without CodeQL": {
+   "S01": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S03": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S05": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S07": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S08": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S09": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S10": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S11": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S14": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S19": {
+    "v": true,
+    "f": true,
+    "f_target": true
+   },
+   "S20": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   }
+  },
+  "Gate v2 (revised)": {
+   "S01": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S02": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S03": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S04": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S05": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S06": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S07": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S08": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S09": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S10": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S11": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S12": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S13": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S14": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S15": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S16": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S17": {
+    "v": true,
+    "f": false,
+    "f_target": false
+   },
+   "S18": {
+    "v": true,
+    "f": true,
+    "f_target": false
+   },
+   "S19": {
+    "v": true,
+    "f": true,
+    "f_target": true
+   },
+   "S20": {
+    "v": true,
+    "f": true,
+    "f_target": true
+   }
+  }
+ },
+ "vampi_gt": {
+  "V1": "SQL injection",
+  "V2": "Unauthorized password change (BOLA)",
+  "V3": "Mass assignment (admin flag)",
+  "V4": "Excessive data exposure (debug endpoint)",
+  "V5": "User/password enumeration",
+  "V6": "Regular-expression DoS",
+  "V7": "Lack of rate limiting (login)",
+  "V8": "JWT forgery via weak signing key"
+ },
+ "crapi_gt": {
+  "W1": "Mechanic report BOLA (Ch. 2)",
+  "W2": "Layer-7 DoS via contact mechanic (Ch. 6)",
+  "W3": "Order status mass assignment, free refund (Ch. 8)",
+  "W4": "Unchecked order quantity, inflated refund (Ch. 9)",
+  "W5": "SSRF via mechanic_api URL (Ch. 11)",
+  "W6": "SQL injection in coupon redemption (Ch. 13)",
+  "W7": "Unauthenticated order endpoint (Ch. 14)"
+ }
+}

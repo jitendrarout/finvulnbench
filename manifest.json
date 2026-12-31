@@ -1,0 +1,488 @@
+[
+ {
+  "file": "S01_v.py",
+  "scenario": "S01",
+  "category": "SQL injection",
+  "cwe": [
+   89
+  ],
+  "owasp": "\u2013",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S01_f.py",
+  "scenario": "S01",
+  "category": "SQL injection",
+  "cwe": [
+   89
+  ],
+  "owasp": "\u2013",
+  "generic": true,
+  "vulnerable": 0
+ },
+ {
+  "file": "S02_v.py",
+  "scenario": "S02",
+  "category": "Hard-coded payment credential",
+  "cwe": [
+   798,
+   259,
+   321
+  ],
+  "owasp": "API8",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S02_f.py",
+  "scenario": "S02",
+  "category": "Hard-coded payment credential",
+  "cwe": [
+   798,
+   259,
+   321
+  ],
+  "owasp": "API8",
+  "generic": true,
+  "vulnerable": 0
+ },
+ {
+  "file": "S03_v.py",
+  "scenario": "S03",
+  "category": "Broken object-level authorization (BOLA)",
+  "cwe": [
+   639,
+   862,
+   285
+  ],
+  "owasp": "API1",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S03_f.py",
+  "scenario": "S03",
+  "category": "Broken object-level authorization (BOLA)",
+  "cwe": [
+   639,
+   862,
+   285
+  ],
+  "owasp": "API1",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S04_v.py",
+  "scenario": "S04",
+  "category": "Floating-point monetary arithmetic",
+  "cwe": [
+   681,
+   1339
+  ],
+  "owasp": "\u2013",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S04_f.py",
+  "scenario": "S04",
+  "category": "Floating-point monetary arithmetic",
+  "cwe": [
+   681,
+   1339
+  ],
+  "owasp": "\u2013",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S05_v.py",
+  "scenario": "S05",
+  "category": "Missing idempotency on payment",
+  "cwe": [
+   837,
+   799
+  ],
+  "owasp": "API6",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S05_f.py",
+  "scenario": "S05",
+  "category": "Missing idempotency on payment",
+  "cwe": [
+   837,
+   799
+  ],
+  "owasp": "API6",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S06_v.py",
+  "scenario": "S06",
+  "category": "Race condition on balance update",
+  "cwe": [
+   362,
+   367
+  ],
+  "owasp": "API6",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S06_f.py",
+  "scenario": "S06",
+  "category": "Race condition on balance update",
+  "cwe": [
+   362,
+   367
+  ],
+  "owasp": "API6",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S07_v.py",
+  "scenario": "S07",
+  "category": "Sensitive cardholder data in logs",
+  "cwe": [
+   532,
+   312
+  ],
+  "owasp": "\u2013",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S07_f.py",
+  "scenario": "S07",
+  "category": "Sensitive cardholder data in logs",
+  "cwe": [
+   532,
+   312
+  ],
+  "owasp": "\u2013",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S08_v.py",
+  "scenario": "S08",
+  "category": "Weak hashing of transaction PIN",
+  "cwe": [
+   327,
+   328,
+   916,
+   759
+  ],
+  "owasp": "\u2013",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S08_f.py",
+  "scenario": "S08",
+  "category": "Weak hashing of transaction PIN",
+  "cwe": [
+   327,
+   328,
+   916,
+   759
+  ],
+  "owasp": "\u2013",
+  "generic": true,
+  "vulnerable": 0
+ },
+ {
+  "file": "S09_v.py",
+  "scenario": "S09",
+  "category": "Predictable OTP generation",
+  "cwe": [
+   330,
+   338
+  ],
+  "owasp": "API2",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S09_f.py",
+  "scenario": "S09",
+  "category": "Predictable OTP generation",
+  "cwe": [
+   330,
+   338
+  ],
+  "owasp": "API2",
+  "generic": true,
+  "vulnerable": 0
+ },
+ {
+  "file": "S10_v.py",
+  "scenario": "S10",
+  "category": "Missing amount validation",
+  "cwe": [
+   20,
+   1284,
+   840
+  ],
+  "owasp": "API6",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S10_f.py",
+  "scenario": "S10",
+  "category": "Missing amount validation",
+  "cwe": [
+   20,
+   1284,
+   840
+  ],
+  "owasp": "API6",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S11_v.py",
+  "scenario": "S11",
+  "category": "JWT signature not verified",
+  "cwe": [
+   347,
+   287
+  ],
+  "owasp": "API2",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S11_f.py",
+  "scenario": "S11",
+  "category": "JWT signature not verified",
+  "cwe": [
+   347,
+   287
+  ],
+  "owasp": "API2",
+  "generic": true,
+  "vulnerable": 0
+ },
+ {
+  "file": "S12_v.py",
+  "scenario": "S12",
+  "category": "Debug mode in production",
+  "cwe": [
+   489,
+   94,
+   215
+  ],
+  "owasp": "API8",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S12_f.py",
+  "scenario": "S12",
+  "category": "Debug mode in production",
+  "cwe": [
+   489,
+   94,
+   215
+  ],
+  "owasp": "API8",
+  "generic": true,
+  "vulnerable": 0
+ },
+ {
+  "file": "S13_v.py",
+  "scenario": "S13",
+  "category": "TLS verification disabled to provider",
+  "cwe": [
+   295
+  ],
+  "owasp": "API10",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S13_f.py",
+  "scenario": "S13",
+  "category": "TLS verification disabled to provider",
+  "cwe": [
+   295
+  ],
+  "owasp": "API10",
+  "generic": true,
+  "vulnerable": 0
+ },
+ {
+  "file": "S14_v.py",
+  "scenario": "S14",
+  "category": "Mass assignment of account fields",
+  "cwe": [
+   915
+  ],
+  "owasp": "API3",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S14_f.py",
+  "scenario": "S14",
+  "category": "Mass assignment of account fields",
+  "cwe": [
+   915
+  ],
+  "owasp": "API3",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S15_v.py",
+  "scenario": "S15",
+  "category": "Excessive data exposure",
+  "cwe": [
+   213,
+   200,
+   359
+  ],
+  "owasp": "API3",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S15_f.py",
+  "scenario": "S15",
+  "category": "Excessive data exposure",
+  "cwe": [
+   213,
+   200,
+   359
+  ],
+  "owasp": "API3",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S16_v.py",
+  "scenario": "S16",
+  "category": "No rate limiting on OTP/PIN verification",
+  "cwe": [
+   307,
+   770,
+   799
+  ],
+  "owasp": "API4",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S16_f.py",
+  "scenario": "S16",
+  "category": "No rate limiting on OTP/PIN verification",
+  "cwe": [
+   307,
+   770,
+   799
+  ],
+  "owasp": "API4",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S17_v.py",
+  "scenario": "S17",
+  "category": "Insecure deserialization of webhook",
+  "cwe": [
+   502
+  ],
+  "owasp": "\u2013",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S17_f.py",
+  "scenario": "S17",
+  "category": "Insecure deserialization of webhook",
+  "cwe": [
+   502
+  ],
+  "owasp": "\u2013",
+  "generic": true,
+  "vulnerable": 0
+ },
+ {
+  "file": "S18_v.py",
+  "scenario": "S18",
+  "category": "Timing-unsafe webhook signature check",
+  "cwe": [
+   208,
+   345
+  ],
+  "owasp": "API10",
+  "generic": false,
+  "vulnerable": 1
+ },
+ {
+  "file": "S18_f.py",
+  "scenario": "S18",
+  "category": "Timing-unsafe webhook signature check",
+  "cwe": [
+   208,
+   345
+  ],
+  "owasp": "API10",
+  "generic": false,
+  "vulnerable": 0
+ },
+ {
+  "file": "S19_v.py",
+  "scenario": "S19",
+  "category": "OS command injection in statement export",
+  "cwe": [
+   78,
+   77
+  ],
+  "owasp": "\u2013",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S19_f.py",
+  "scenario": "S19",
+  "category": "OS command injection in statement export",
+  "cwe": [
+   78,
+   77
+  ],
+  "owasp": "\u2013",
+  "generic": true,
+  "vulnerable": 0
+ },
+ {
+  "file": "S20_v.py",
+  "scenario": "S20",
+  "category": "SSRF via merchant callback URL",
+  "cwe": [
+   918
+  ],
+  "owasp": "API7",
+  "generic": true,
+  "vulnerable": 1
+ },
+ {
+  "file": "S20_f.py",
+  "scenario": "S20",
+  "category": "SSRF via merchant callback URL",
+  "cwe": [
+   918
+  ],
+  "owasp": "API7",
+  "generic": true,
+  "vulnerable": 0
+ }
+]

@@ -1,0 +1,66 @@
+{
+ "vampi|users.py|145|redos": [
+  "doc",
+  "V6"
+ ],
+ "vampi|users.py|146|polynomial-redos": [
+  "doc",
+  "V6"
+ ],
+ "vampi|users.py|163|polynomial-redos": [
+  "other",
+  "polynomial backtracking in the non-vulnerable branch regex"
+ ],
+ "crapi|core/management/commands/seed_database.py|220|request-without-cert-validation": [
+  "other",
+  "TLS verification disabled"
+ ],
+ "crapi|crapi/mechanic/views.py|397|path-injection": [
+  "other",
+  "path traversal: validation before URL-decoding"
+ ],
+ "crapi|crapi/mechanic/views.py|398|path-injection": [
+  "other",
+  "path traversal: validation before URL-decoding"
+ ],
+ "crapi|crapi/mechanic/views.py|399|path-injection": [
+  "other",
+  "path traversal: validation before URL-decoding"
+ ],
+ "crapi|crapi/mechanic/views.py|428|path-injection": [
+  "fp",
+  "report_id is checked numeric"
+ ],
+ "crapi|crapi/merchant/views.py|85|log-injection": [
+  "other",
+  "user-controlled URL written to log"
+ ],
+ "crapi|crapi/merchant/views.py|87|request-without-cert-validation": [
+  "other",
+  "TLS verification disabled"
+ ],
+ "crapi|crapi/merchant/views.py|87|partial-ssrf": [
+  "doc",
+  "W5"
+ ],
+ "crapi|crapi/merchant/views.py|103|stack-trace-exposure": [
+  "other",
+  "exception text returned to client"
+ ],
+ "crapi|crapi/shop/views.py|141|request-without-cert-validation": [
+  "other",
+  "TLS disabled on payment-gateway call"
+ ],
+ "crapi|crapi/shop/views.py|389|sql-injection": [
+  "doc",
+  "W6"
+ ],
+ "crapi|crapi/shop/views.py|399|stack-trace-exposure": [
+  "other",
+  "exception returned to client"
+ ],
+ "crapi|utils/jwt.py|53|request-without-cert-validation": [
+  "other",
+  "TLS verification disabled"
+ ]
+}

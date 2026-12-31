@@ -1,0 +1,16 @@
+# Tests for this repository: gate behaviour, frozen rule hashes and recorded results.
+name: tests
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions: { contents: read }
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install bandit==1.9.4
+      - run: python -m unittest discover -s tests -v

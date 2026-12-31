@@ -1,0 +1,86 @@
+[
+ {
+  "tool": "fintech",
+  "rule": "FT01-float-money",
+  "cwe": [
+   681
+  ],
+  "file": "ext/crAPI/services/workshop/core/management/commands/seed_database.py",
+  "line": 50,
+  "severity": "MEDIUM",
+  "message": "Monetary value converted to binary float",
+  "remediation": "Use decimal.Decimal (or integer minor units) and explicit rounding."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT01-float-money",
+  "cwe": [
+   681
+  ],
+  "file": "ext/crAPI/services/workshop/crapi/apps.py",
+  "line": 44,
+  "severity": "MEDIUM",
+  "message": "Monetary value converted to binary float",
+  "remediation": "Use decimal.Decimal (or integer minor units) and explicit rounding."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT01-float-money",
+  "cwe": [
+   681
+  ],
+  "file": "ext/crAPI/services/workshop/crapi/shop/views.py",
+  "line": 200,
+  "severity": "MEDIUM",
+  "message": "Monetary value converted to binary float",
+  "remediation": "Use decimal.Decimal (or integer minor units) and explicit rounding."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT01-float-money",
+  "cwe": [
+   681
+  ],
+  "file": "ext/crAPI/services/workshop/crapi/shop/views.py",
+  "line": 139,
+  "severity": "MEDIUM",
+  "message": "Monetary value converted to binary float",
+  "remediation": "Use decimal.Decimal (or integer minor units) and explicit rounding."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT01-float-money",
+  "cwe": [
+   681
+  ],
+  "file": "ext/crAPI/services/workshop/crapi/shop/views.py",
+  "line": 252,
+  "severity": "MEDIUM",
+  "message": "Monetary value converted to binary float",
+  "remediation": "Use decimal.Decimal (or integer minor units) and explicit rounding."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT11-hardcoded-credential",
+  "cwe": [
+   798
+  ],
+  "file": "ext/crAPI/services/workshop/crapi_site/settings.py",
+  "line": 68,
+  "severity": "HIGH",
+  "message": "Hard-coded credential assigned to 'API_GATEWAY_PASSWORD'",
+  "remediation": "Load secrets from a vault or environment; rotate the exposed key."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT11-hardcoded-credential",
+  "cwe": [
+   798
+  ],
+  "file": "ext/crAPI/services/workshop/utils/messages.py",
+  "line": 22,
+  "severity": "HIGH",
+  "message": "Hard-coded credential assigned to 'INVALID_TOKEN'",
+  "remediation": "Load secrets from a vault or environment; rotate the exposed key."
+ }
+]

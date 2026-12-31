@@ -1,0 +1,374 @@
+[
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S02_f.py",
+  "line": 10,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT11-hardcoded-credential",
+  "cwe": [
+   798
+  ],
+  "file": "bench/S02_v.py",
+  "line": 6,
+  "severity": "HIGH",
+  "message": "Hard-coded credential assigned to 'PAYSTACK_SECRET'",
+  "remediation": "Load secrets from a vault or environment; rotate the exposed key."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S02_v.py",
+  "line": 9,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT04-bola",
+  "cwe": [
+   639
+  ],
+  "file": "bench/S03_v.py",
+  "line": 9,
+  "severity": "HIGH",
+  "message": "Object fetched by client-supplied 'account_id' without ownership check",
+  "remediation": "Scope the query to the authenticated principal or compare owner_id."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT05-amount-unvalidated",
+  "cwe": [
+   1284
+  ],
+  "file": "bench/S04_f.py",
+  "line": 9,
+  "severity": "HIGH",
+  "message": "'amount' from request used without sign/range check",
+  "remediation": "Reject non-positive, over-limit and over-precise amounts before use."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT01-float-money",
+  "cwe": [
+   681
+  ],
+  "file": "bench/S04_v.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Monetary value converted to binary float",
+  "remediation": "Use decimal.Decimal (or integer minor units) and explicit rounding."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT05-amount-unvalidated",
+  "cwe": [
+   1284
+  ],
+  "file": "bench/S04_v.py",
+  "line": 8,
+  "severity": "HIGH",
+  "message": "'amount' from request used without sign/range check",
+  "remediation": "Reject non-positive, over-limit and over-precise amounts before use."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S05_v.py",
+  "line": 7,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S06_f.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT03-balance-race",
+  "cwe": [
+   362
+  ],
+  "file": "bench/S06_v.py",
+  "line": 16,
+  "severity": "HIGH",
+  "message": "Balance read-modify-write without row lock or atomic update",
+  "remediation": "Use SELECT ... FOR UPDATE inside a transaction or a conditional atomic UPDATE."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S06_v.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S07_f.py",
+  "line": 9,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT06-sensitive-log",
+  "cwe": [
+   532
+  ],
+  "file": "bench/S07_v.py",
+  "line": 11,
+  "severity": "HIGH",
+  "message": "Cardholder/credential data written to logs",
+  "remediation": "Log only masked values (e.g., last 4 digits) or tokens."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S07_v.py",
+  "line": 9,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT09-no-rate-limit",
+  "cwe": [
+   307
+  ],
+  "file": "bench/S08_f.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Credential/OTP endpoint has no rate-limiting decorator",
+  "remediation": "Apply per-identity and per-IP rate limits with lockout."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT09-no-rate-limit",
+  "cwe": [
+   307
+  ],
+  "file": "bench/S08_v.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Credential/OTP endpoint has no rate-limiting decorator",
+  "remediation": "Apply per-identity and per-IP rate limits with lockout."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT09-no-rate-limit",
+  "cwe": [
+   307
+  ],
+  "file": "bench/S09_f.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Credential/OTP endpoint has no rate-limiting decorator",
+  "remediation": "Apply per-identity and per-IP rate limits with lockout."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT09-no-rate-limit",
+  "cwe": [
+   307
+  ],
+  "file": "bench/S09_v.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Credential/OTP endpoint has no rate-limiting decorator",
+  "remediation": "Apply per-identity and per-IP rate limits with lockout."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S10_f.py",
+  "line": 10,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT05-amount-unvalidated",
+  "cwe": [
+   1284
+  ],
+  "file": "bench/S10_v.py",
+  "line": 10,
+  "severity": "HIGH",
+  "message": "'amount' from request used without sign/range check",
+  "remediation": "Reject non-positive, over-limit and over-precise amounts before use."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S10_v.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "bench/S13_f.py",
+  "line": 10,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: bvn",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT09-no-rate-limit",
+  "cwe": [
+   307
+  ],
+  "file": "bench/S13_f.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Credential/OTP endpoint has no rate-limiting decorator",
+  "remediation": "Apply per-identity and per-IP rate limits with lockout."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "bench/S13_v.py",
+  "line": 10,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: bvn",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT09-no-rate-limit",
+  "cwe": [
+   307
+  ],
+  "file": "bench/S13_v.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Credential/OTP endpoint has no rate-limiting decorator",
+  "remediation": "Apply per-identity and per-IP rate limits with lockout."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT08-mass-assignment",
+  "cwe": [
+   915
+  ],
+  "file": "bench/S14_v.py",
+  "line": 10,
+  "severity": "HIGH",
+  "message": "Arbitrary request fields copied onto model with setattr",
+  "remediation": "Iterate over an allow-list of editable fields."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT07-data-exposure",
+  "cwe": [
+   213
+  ],
+  "file": "bench/S15_v.py",
+  "line": 9,
+  "severity": "HIGH",
+  "message": "Sensitive fields exposed in object: bvn, card_number, cvv, pin_hash",
+  "remediation": "Return a minimal DTO; mask or omit secrets and identifiers."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT09-no-rate-limit",
+  "cwe": [
+   307
+  ],
+  "file": "bench/S16_v.py",
+  "line": 8,
+  "severity": "MEDIUM",
+  "message": "Credential/OTP endpoint has no rate-limiting decorator",
+  "remediation": "Apply per-identity and per-IP rate limits with lockout."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S18_f.py",
+  "line": 10,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT10-timing-unsafe-compare",
+  "cwe": [
+   208
+  ],
+  "file": "bench/S18_v.py",
+  "line": 13,
+  "severity": "MEDIUM",
+  "message": "Secret value 'signature' compared with ==",
+  "remediation": "Use hmac.compare_digest for signatures, tokens and OTPs."
+ },
+ {
+  "tool": "fintech",
+  "rule": "FT02-missing-idempotency",
+  "cwe": [
+   837
+  ],
+  "file": "bench/S18_v.py",
+  "line": 10,
+  "severity": "MEDIUM",
+  "message": "Payment-creating endpoint has no idempotency key handling",
+  "remediation": "Require an Idempotency-Key header and replay the stored response for duplicates."
+ }
+]
